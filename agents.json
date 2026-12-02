@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-11-23",
+ "updated": "2026-12-02",
  "updates": [
+  {
+   "date": "2026-12-02",
+   "text": "Added Claude Design, Anthropic's on-brand AI design tool"
+  },
   {
    "date": "2026-11-23",
    "text": "Added Mo by Momentic, an AI QA agent that tests your app and files the bugs"
@@ -48,6 +52,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "claude-design",
+   "name": "Claude Design",
+   "maker": "Anthropic",
+   "category": "design",
+   "url": "https://claude.com/product/design",
+   "oneLiner": "Describe a visual and Claude builds an on-brand first draft you can refine, share or hand off.",
+   "forWho": "Designers, PMs and marketers who need on-brand mockups fast",
+   "standout": "Imports your design system from code or design files so drafts use your real components.",
+   "pricing": "Included in every Claude plan, Free too",
+   "tags": [
+    "mockups",
+    "design-systems",
+    "prototyping"
+   ],
+   "verified": "2026-12-02",
+   "added": "2026-12-02"
+  },
   {
    "id": "momentic-mo",
    "name": "Mo",
@@ -728,6 +750,10 @@
     {
      "tool": "bolt",
      "when": "You're starting a build from an existing Figma design or GitHub repo and want to keep your design system."
+    },
+    {
+     "tool": "claude-design",
+     "when": "Pick it when you already use Claude and want drafts built from your own components."
     }
    ],
    "workflows": [

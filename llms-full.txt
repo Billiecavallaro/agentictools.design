@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 30 agents, 6 categories, 6 workflows. Last updated 2026-11-23.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 31 agents, 6 categories, 6 workflows. Last updated 2026-12-02.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -107,6 +107,7 @@ Index: https://agentictools.design/use-cases/
   3. Claude Code (https://agentictools.design/agents/claude-code/): Builds the chosen version. Wonder runs it in its own git worktree, and you get the change back to review. Pricing: Included with paid Claude plans; Team $20/seat/mo billed annually
 - Alternative: Magic Patterns (https://agentictools.design/agents/magic-patterns/), when: You want concepts outside Figma that still match your system. Import your component library, then hand off to a coding agent.
 - Alternative: Bolt (https://agentictools.design/agents/bolt/), when: You're starting a build from an existing Figma design or GitHub repo and want to keep your design system.
+- Alternative: Claude Design (https://agentictools.design/agents/claude-design/), when: Pick it when you already use Claude and want drafts built from your own components.
 - Watch out: AI is only as on-brand as your library. If your components and tokens are messy in Figma, the agent will copy the mess faithfully.
 
 ### What's the best AI setup to turn a whiteboard sketch into a prototype?
@@ -190,6 +191,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Claude Design (by Anthropic)
+- Profile: https://agentictools.design/agents/claude-design/
+- Official site: https://claude.com/product/design
+- What it does: Describe a visual and Claude builds an on-brand first draft you can refine, share or hand off.
+- For: Designers, PMs and marketers who need on-brand mockups fast
+- Best at: Imports your design system from code or design files so drafts use your real components.
+- Pricing: Included in every Claude plan, Free too
+- Tags: mockups, design-systems, prototyping
+- Checked on its own site: 2026-12-02
 
 ### Figma agent (by Figma)
 - Profile: https://agentictools.design/agents/figma-agent/
