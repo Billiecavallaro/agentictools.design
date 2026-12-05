@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "updates": [
+  {
+   "date": "2026-12-05",
+   "text": "Added Hexby, a visual canvas for designing in your real codebase"
+  },
   {
    "date": "2026-12-02",
    "text": "Added Claude Design, Anthropic's on-brand AI design tool"
@@ -52,6 +56,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "hexby",
+   "name": "Hexby",
+   "maker": "Locofy",
+   "category": "design",
+   "url": "https://hexby.ai/",
+   "oneLiner": "Turns your real frontend code into a visual canvas you edit through your coding agent.",
+   "forWho": "Designers and PMs working on coded products",
+   "standout": "Click on your live UI to pin a change, and your own coding agent makes it in the code.",
+   "pricing": "Free while in beta",
+   "tags": [
+    "design-in-code",
+    "canvas",
+    "coding-agents"
+   ],
+   "verified": "2026-12-05",
+   "added": "2026-12-05"
+  },
   {
    "id": "claude-design",
    "name": "Claude Design",
@@ -859,6 +881,10 @@
     {
      "tool": "cursor",
      "when": "An engineer is pairing with you. Cursor's cloud agents build, test and demo features in parallel."
+    },
+    {
+     "tool": "hexby",
+     "when": "Pick it when you want to tweak the shipped UI visually and let your coding agent write the code."
     }
    ],
    "workflows": [
