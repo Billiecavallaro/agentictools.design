@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "updates": [
+  {
+   "date": "2026-12-06",
+   "text": "Added Amplitude Wave, a product agent that turns usage data into changes to test"
+  },
   {
    "date": "2026-12-05",
    "text": "Added Hexby, a visual canvas for designing in your real codebase"
@@ -56,6 +60,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "amplitude-wave",
+   "name": "Amplitude Wave",
+   "maker": "Amplitude",
+   "category": "pm",
+   "url": "https://amplitude.com/wave",
+   "oneLiner": "A product agent that reads your analytics and code, then suggests changes to move a metric",
+   "forWho": "Product teams already using Amplitude analytics",
+   "standout": "It surfaces what to build, runs the experiment and measures the impact after it ships",
+   "pricing": "See site",
+   "tags": [
+    "product-analytics",
+    "opportunities",
+    "experiments"
+   ],
+   "verified": "2026-12-06",
+   "added": "2026-12-06"
+  },
   {
    "id": "hexby",
    "name": "Hexby",
@@ -1021,6 +1043,10 @@
     {
      "tool": "atlassian-rovo",
      "when": "Your team runs on Jira and Confluence. Its agents draft roadmaps and route backlog work."
+    },
+    {
+     "tool": "amplitude-wave",
+     "when": "Pick it when your team already has Amplitude analytics and session replays."
     }
    ],
    "workflows": [

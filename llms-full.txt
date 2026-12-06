@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 32 agents, 6 categories, 6 workflows. Last updated 2026-12-05.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 33 agents, 6 categories, 6 workflows. Last updated 2026-12-06.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -56,6 +56,7 @@ Index: https://agentictools.design/use-cases/
   3. Linear Agent (https://agentictools.design/agents/linear-agents/): Turns the spec into issues you can delegate to Cursor, Codex or ChatPRD, and shows each change and its reasoning. Pricing: Free plan includes agents; paid from $10/user/mo billed yearly
 - Alternative: Dovetail (https://agentictools.design/agents/dovetail/), when: You're at a larger org with a research team. Its agents route ranked customer needs to Jira, Linear or Cursor.
 - Alternative: Rovo (https://agentictools.design/agents/atlassian-rovo/), when: Your team runs on Jira and Confluence. Its agents draft roadmaps and route backlog work.
+- Alternative: Amplitude Wave (https://agentictools.design/agents/amplitude-wave/), when: Pick it when your team already has Amplitude analytics and session replays.
 - Watch out: Ranked feedback tells you what's loud, not what's important. Keep the call on which bet to take with a person.
 
 ### What's the best AI setup to write a PRD from meeting notes?
@@ -361,6 +362,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Product & specs
+
+### Amplitude Wave (by Amplitude)
+- Profile: https://agentictools.design/agents/amplitude-wave/
+- Official site: https://amplitude.com/wave
+- What it does: A product agent that reads your analytics and code, then suggests changes to move a metric
+- For: Product teams already using Amplitude analytics
+- Best at: It surfaces what to build, runs the experiment and measures the impact after it ships
+- Pricing: See site
+- Tags: product-analytics, opportunities, experiments
+- Checked on its own site: 2026-12-06
 
 ### Samepage Bets (by Samepage)
 - Profile: https://agentictools.design/agents/samepage-bets/

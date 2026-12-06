@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 32 agents, 6 categories, 6 workflows. Last updated 2026-12-05.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 33 agents, 6 categories, 6 workflows. Last updated 2026-12-06.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -50,6 +50,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Product & specs
 
+- [Amplitude Wave](https://agentictools.design/agents/amplitude-wave/): A product agent that reads your analytics and code, then suggests changes to move a metric (by Amplitude)
 - [Samepage Bets](https://agentictools.design/agents/samepage-bets/): Pulls customer feedback into one place, ranks it, then has agents research, spec and ship the work. (by Samepage)
 - [ChatPRD](https://agentictools.design/agents/chatprd/): AI product-management assistant that drafts, reviews and prototypes specs. (by ChatPRD)
 - [Linear Agent](https://agentictools.design/agents/linear-agents/): Issue tracker where AI agents are workspace members you can assign work to. (by Linear)
