@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "updates": [
+  {
+   "date": "2026-12-08",
+   "text": "Added Juice, a design taste AI model that turns a brief into a web page"
+  },
   {
    "date": "2026-12-06",
    "text": "Added Amplitude Wave, a product agent that turns usage data into changes to test"
@@ -60,6 +64,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "juice",
+   "name": "Juice",
+   "maker": "MagicPath",
+   "category": "design",
+   "url": "https://tryjuice.ai/",
+   "oneLiner": "An AI model trained to think like a designer that turns a short brief into a finished web page",
+   "forWho": "Designers and PMs who want a polished first draft fast",
+   "standout": "Aims for real design taste, so first drafts look less generic than typical AI output",
+   "pricing": "See site",
+   "tags": [
+    "ui-generation",
+    "landing-pages",
+    "design-model"
+   ],
+   "verified": "2026-12-08",
+   "added": "2026-12-08"
+  },
   {
    "id": "amplitude-wave",
    "name": "Amplitude Wave",
@@ -758,6 +780,10 @@
     {
      "tool": "figma-make",
      "when": "Your team lives in Figma and wants the prototype next to the designs."
+    },
+    {
+     "tool": "juice",
+     "when": "Pick it when you want a polished-looking first draft page from a short brief."
     }
    ],
    "workflows": [

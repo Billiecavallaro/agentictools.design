@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 33 agents, 6 categories, 6 workflows. Last updated 2026-12-06.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 34 agents, 6 categories, 6 workflows. Last updated 2026-12-08.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -95,6 +95,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Magic Patterns (https://agentictools.design/agents/magic-patterns/), when: The prototype has to look like your real product. Import your component library and it turns the PRD into high-fidelity UI.
 - Alternative: Lovable (https://agentictools.design/agents/lovable/), when: You need more than a demo. Hosting, sign-in and payments come built in.
 - Alternative: Figma Make (https://agentictools.design/agents/figma-make/), when: Your team lives in Figma and wants the prototype next to the designs.
+- Alternative: Juice (https://agentictools.design/agents/juice/), when: Pick it when you want a polished-looking first draft page from a short brief.
 - Watch out: Don't polish the prototype before the test. The point is to find out which parts of the spec are wrong while they're still cheap to change.
 
 ### What's the best AI setup to generate UI that uses your own design system?
@@ -193,6 +194,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Juice (by MagicPath)
+- Profile: https://agentictools.design/agents/juice/
+- Official site: https://tryjuice.ai/
+- What it does: An AI model trained to think like a designer that turns a short brief into a finished web page
+- For: Designers and PMs who want a polished first draft fast
+- Best at: Aims for real design taste, so first drafts look less generic than typical AI output
+- Pricing: See site
+- Tags: ui-generation, landing-pages, design-model
+- Checked on its own site: 2026-12-08
 
 ### Hexby (by Locofy)
 - Profile: https://agentictools.design/agents/hexby/

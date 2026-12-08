@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 33 agents, 6 categories, 6 workflows. Last updated 2026-12-06.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 34 agents, 6 categories, 6 workflows. Last updated 2026-12-08.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -25,6 +25,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Design
 
+- [Juice](https://agentictools.design/agents/juice/): An AI model trained to think like a designer that turns a short brief into a finished web page (by MagicPath)
 - [Hexby](https://agentictools.design/agents/hexby/): Turns your real frontend code into a visual canvas you edit through your coding agent. (by Locofy)
 - [Claude Design](https://agentictools.design/agents/claude-design/): Describe a visual and Claude builds an on-brand first draft you can refine, share or hand off. (by Anthropic)
 - [Figma agent](https://agentictools.design/agents/figma-agent/): An AI agent inside Figma Design that plans and carries out multi-step design tasks on your canvas. (by Figma)
