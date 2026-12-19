@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 40 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 41 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -112,6 +112,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Bolt (https://agentictools.design/agents/bolt/), when: You're starting a build from an existing Figma design or GitHub repo and want to keep your design system.
 - Alternative: Claude Design (https://agentictools.design/agents/claude-design/), when: Pick it when you already use Claude and want drafts built from your own components.
 - Alternative: Paper (https://agentictools.design/agents/paper/), when: Pick it when you want agents to pull your real components onto a canvas and push changes back.
+- Alternative: AIDesigner Desktop (https://agentictools.design/agents/aidesigner-desktop/), when: Pick it when you already use Claude Code or Codex and want designs that match your codebase.
 - Watch out: AI is only as on-brand as your library. If your components and tokens are messy in Figma, the agent will copy the mess faithfully.
 
 ### What's the best AI setup to turn a whiteboard sketch into a prototype?
@@ -198,6 +199,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### AIDesigner Desktop (by AIDesigner)
+- Profile: https://agentictools.design/agents/aidesigner-desktop/
+- Official site: https://www.aidesigner.ai/desktop
+- What it does: A design canvas where your coding agent makes and edits UI, drawing on a library of real screens
+- For: Designers and builders who already use a coding agent
+- Best at: Link your repo and new designs match your colors, fonts and components, then the agent builds them in
+- Pricing: Free plan; Plus $20/mo
+- Tags: design-canvas, coding-agents, ui-generation
+- Checked on its own site: 2026-12-19
 
 ### Raylight (by Frames of Motion)
 - Profile: https://agentictools.design/agents/raylight/

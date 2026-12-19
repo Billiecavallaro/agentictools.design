@@ -4,6 +4,10 @@
  "updates": [
   {
    "date": "2026-12-19",
+   "text": "Added AIDesigner Desktop, a design canvas for your coding agent"
+  },
+  {
+   "date": "2026-12-19",
    "text": "Added Raylight, an HTML design canvas that turns your screens into launch videos"
   },
   {
@@ -88,6 +92,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "aidesigner-desktop",
+   "name": "AIDesigner Desktop",
+   "maker": "AIDesigner",
+   "category": "design",
+   "url": "https://www.aidesigner.ai/desktop",
+   "oneLiner": "A design canvas where your coding agent makes and edits UI, drawing on a library of real screens",
+   "forWho": "Designers and builders who already use a coding agent",
+   "standout": "Link your repo and new designs match your colors, fonts and components, then the agent builds them in",
+   "pricing": "Free plan; Plus $20/mo",
+   "tags": [
+    "design-canvas",
+    "coding-agents",
+    "ui-generation"
+   ],
+   "verified": "2026-12-19",
+   "added": "2026-12-19"
+  },
   {
    "id": "raylight",
    "name": "Raylight",
@@ -961,6 +983,10 @@
     {
      "tool": "paper",
      "when": "Pick it when you want agents to pull your real components onto a canvas and push changes back."
+    },
+    {
+     "tool": "aidesigner-desktop",
+     "when": "Pick it when you already use Claude Code or Codex and want designs that match your codebase."
     }
    ],
    "workflows": [
