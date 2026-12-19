@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 34 agents, 6 categories, 6 workflows. Last updated 2026-12-08.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 37 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -25,6 +25,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Design
 
+- [Cora](https://agentictools.design/agents/canva-cora/): Canva's AI agent that plans and builds whole design projects from one chat, all editable (by Canva)
 - [Juice](https://agentictools.design/agents/juice/): An AI model trained to think like a designer that turns a short brief into a finished web page (by MagicPath)
 - [Hexby](https://agentictools.design/agents/hexby/): Turns your real frontend code into a visual canvas you edit through your coding agent. (by Locofy)
 - [Claude Design](https://agentictools.design/agents/claude-design/): Describe a visual and Claude builds an on-brand first draft you can refine, share or hand off. (by Anthropic)
@@ -60,6 +61,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Build
 
+- [TestSprite](https://agentictools.design/agents/testsprite/): An AI testing agent that writes end-to-end tests, runs them after each change and reports what broke (by TestSprite)
 - [Mo](https://agentictools.design/agents/momentic-mo/): An AI QA agent that tests your running web or mobile app from a plain-language prompt and files the bugs it finds. (by Momentic)
 - [Netlify AI App Builder](https://agentictools.design/agents/netlify-ai-app-builder/): Describe an app in plain words and built-in agents code it, preview it and host it on Netlify. (by Netlify)
 - [FlutterFlow](https://agentictools.design/agents/flutterflow/): Describe a phone app and its agent builds a native iOS and Android version, backend included. (by FlutterFlow)
@@ -71,6 +73,7 @@ Index: https://agentictools.design/use-cases/
 
 ## General
 
+- [Zapier Zaps](https://agentictools.design/agents/zapier-zaps/): Describe an automation to an AI agent and it builds a Zap that Zapier hosts and keeps running (by Zapier)
 - [Claude](https://agentictools.design/agents/claude/): General AI assistant on web, desktop and mobile for writing, analysis and research. (by Anthropic)
 - [ChatGPT agent](https://agentictools.design/agents/chatgpt-agent/): ChatGPT mode that uses its own browser to complete multi-step tasks. (by OpenAI)
 - [Comet](https://agentictools.design/agents/perplexity-comet/): AI browser with a built-in assistant that researches and acts on pages. (by Perplexity)

@@ -1,7 +1,19 @@
 {
  "schema": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-19",
  "updates": [
+  {
+   "date": "2026-12-19",
+   "text": "Added Cora, Canva's AI agent for whole design projects"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Added TestSprite, an AI agent that tests apps after every change"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Added Zapier Zaps, automations an AI agent builds for you"
+  },
   {
    "date": "2026-12-08",
    "text": "Added Juice, a design taste AI model that turns a brief into a web page"
@@ -64,6 +76,60 @@
   }
  ],
  "agents": [
+  {
+   "id": "canva-cora",
+   "name": "Cora",
+   "maker": "Canva",
+   "category": "design",
+   "url": "https://www.canva.com/canva-cora/",
+   "oneLiner": "Canva's AI agent that plans and builds whole design projects from one chat, all editable",
+   "forWho": "Designers and teams making decks, sites and campaigns",
+   "standout": "One conversation can turn a brief into on-brand slides, pages and posts using your Brand Kit",
+   "pricing": "Free plan included; top Ultra mode on paid plans",
+   "tags": [
+    "design-agent",
+    "presentations",
+    "brand"
+   ],
+   "verified": "2026-12-19",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "testsprite",
+   "name": "TestSprite",
+   "maker": "TestSprite",
+   "category": "build",
+   "url": "https://www.testsprite.com/",
+   "oneLiner": "An AI testing agent that writes end-to-end tests, runs them after each change and reports what broke",
+   "forWho": "Builders shipping apps made with coding agents",
+   "standout": "Rechecks your whole app on every change, with no test code to write",
+   "pricing": "Free plan with 150 credits a month",
+   "tags": [
+    "testing",
+    "qa",
+    "coding-agents"
+   ],
+   "verified": "2026-12-19",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "zapier-zaps",
+   "name": "Zapier Zaps",
+   "maker": "Zapier",
+   "category": "general",
+   "url": "https://zapier.com/workflows",
+   "oneLiner": "Describe an automation to an AI agent and it builds a Zap that Zapier hosts and keeps running",
+   "forWho": "PMs and teams automating work across apps",
+   "standout": "Claude or ChatGPT can build the Zap from plain words, and it keeps running after you close your laptop",
+   "pricing": "Priced by tasks used; see site",
+   "tags": [
+    "automation",
+    "workflows",
+    "integrations"
+   ],
+   "verified": "2026-12-19",
+   "added": "2026-12-19"
+  },
   {
    "id": "juice",
    "name": "Juice",
@@ -1177,6 +1243,10 @@
     {
      "tool": "momentic-mo",
      "when": "You want the running app checked before release, with each bug filed and reproduced for you."
+    },
+    {
+     "tool": "testsprite",
+     "when": "Pick it to recheck the whole app automatically after design fixes ship."
     }
    ],
    "workflows": [
@@ -1251,6 +1321,10 @@
     {
      "tool": "dovetail",
      "when": "The updates are about research and customer insight."
+    },
+    {
+     "tool": "zapier-zaps",
+     "when": "Pick it when updates need to pull from many apps your team already uses."
     }
    ],
    "workflows": [],

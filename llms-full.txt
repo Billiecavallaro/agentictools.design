@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 34 agents, 6 categories, 6 workflows. Last updated 2026-12-08.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 37 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -163,6 +163,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Codex (https://agentictools.design/agents/openai-codex/), when: Your team is on ChatGPT. Codex runs the fixes in the cloud and checks them with browser tools.
 - Alternative: Claude Code (https://agentictools.design/agents/claude-code/), when: You want to kick fixes off from Slack or GitHub and get pull requests back.
 - Alternative: Mo (https://agentictools.design/agents/momentic-mo/), when: You want the running app checked before release, with each bug filed and reproduced for you.
+- Alternative: TestSprite (https://agentictools.design/agents/testsprite/), when: Pick it to recheck the whole app automatically after design fixes ship.
 - Watch out: Write each issue like a tiny spec: the screen, what's wrong, what right looks like, and a screenshot. Vague tickets get vague fixes.
 
 ### What's the best AI setup to build a working app without writing code?
@@ -190,10 +191,21 @@ Index: https://agentictools.design/use-cases/
   2. Claude (https://agentictools.design/agents/claude/): Drafts the part that needs judgment: what changed, why it matters and what you need from people. Pricing: Free plan; Pro $20/mo ($17 billed annually)
 - Alternative: Rovo (https://agentictools.design/agents/atlassian-rovo/), when: Your team runs on Jira and Confluence. Its agents work across both.
 - Alternative: Dovetail (https://agentictools.design/agents/dovetail/), when: The updates are about research and customer insight.
+- Alternative: Zapier Zaps (https://agentictools.design/agents/zapier-zaps/), when: Pick it when updates need to pull from many apps your team already uses.
 - Watch out: Automate the gathering, not the judgment. Read each update before it goes out, at least for the first month.
 
 
 ## Design
+
+### Cora (by Canva)
+- Profile: https://agentictools.design/agents/canva-cora/
+- Official site: https://www.canva.com/canva-cora/
+- What it does: Canva's AI agent that plans and builds whole design projects from one chat, all editable
+- For: Designers and teams making decks, sites and campaigns
+- Best at: One conversation can turn a brief into on-brand slides, pages and posts using your Brand Kit
+- Pricing: Free plan included; top Ultra mode on paid plans
+- Tags: design-agent, presentations, brand
+- Checked on its own site: 2026-12-19
 
 ### Juice (by MagicPath)
 - Profile: https://agentictools.design/agents/juice/
@@ -437,6 +449,16 @@ Index: https://agentictools.design/use-cases/
 
 ## Build
 
+### TestSprite (by TestSprite)
+- Profile: https://agentictools.design/agents/testsprite/
+- Official site: https://www.testsprite.com/
+- What it does: An AI testing agent that writes end-to-end tests, runs them after each change and reports what broke
+- For: Builders shipping apps made with coding agents
+- Best at: Rechecks your whole app on every change, with no test code to write
+- Pricing: Free plan with 150 credits a month
+- Tags: testing, qa, coding-agents
+- Checked on its own site: 2026-12-19
+
 ### Mo (by Momentic)
 - Profile: https://agentictools.design/agents/momentic-mo/
 - Official site: https://momentic.ai/mo
@@ -519,6 +541,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## General
+
+### Zapier Zaps (by Zapier)
+- Profile: https://agentictools.design/agents/zapier-zaps/
+- Official site: https://zapier.com/workflows
+- What it does: Describe an automation to an AI agent and it builds a Zap that Zapier hosts and keeps running
+- For: PMs and teams automating work across apps
+- Best at: Claude or ChatGPT can build the Zap from plain words, and it keeps running after you close your laptop
+- Pricing: Priced by tasks used; see site
+- Tags: automation, workflows, integrations
+- Checked on its own site: 2026-12-19
 
 ### Claude (by Anthropic)
 - Profile: https://agentictools.design/agents/claude/
