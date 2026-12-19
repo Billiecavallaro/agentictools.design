@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 37 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 40 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -43,6 +43,7 @@ Index: https://agentictools.design/use-cases/
   2. Maze (https://agentictools.design/agents/maze/): Recruits participants from a 6M+ panel, runs the test unmoderated and generates the report. Pricing: Free trial; plans, see site
 - Alternative: v0 (https://agentictools.design/agents/v0/), when: The prototype needs to be a deployed web app, not a click-through.
 - Alternative: Outset (https://agentictools.design/agents/outset/), when: You want conversations, not task completion. It runs AI-moderated interviews at scale.
+- Alternative: Research Flow (https://agentictools.design/agents/typeform-research-flow/), when: Pick it when you want an AI to run the session and catch what people's own feedback misses.
 - Watch out: Write tasks as goals, like find a plan for a team of five, not as instructions like click Pricing. Otherwise you're testing your copy, not your design.
 
 ### What's the best AI setup to turn customer feedback into a spec?
@@ -110,6 +111,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Magic Patterns (https://agentictools.design/agents/magic-patterns/), when: You want concepts outside Figma that still match your system. Import your component library, then hand off to a coding agent.
 - Alternative: Bolt (https://agentictools.design/agents/bolt/), when: You're starting a build from an existing Figma design or GitHub repo and want to keep your design system.
 - Alternative: Claude Design (https://agentictools.design/agents/claude-design/), when: Pick it when you already use Claude and want drafts built from your own components.
+- Alternative: Paper (https://agentictools.design/agents/paper/), when: Pick it when you want agents to pull your real components onto a canvas and push changes back.
 - Watch out: AI is only as on-brand as your library. If your components and tokens are messy in Figma, the agent will copy the mess faithfully.
 
 ### What's the best AI setup to turn a whiteboard sketch into a prototype?
@@ -196,6 +198,26 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Raylight (by Frames of Motion)
+- Profile: https://agentictools.design/agents/raylight/
+- Official site: https://www.raylight.app/
+- What it does: Design real HTML and CSS screens, prototype them, then make a launch video from the same file
+- For: Product designers and startup teams shipping launches
+- Best at: Animates your actual screens in 3D for demo videos, and AI coding agents can edit the canvas
+- Pricing: Free for design; paid plans for video
+- Tags: html-canvas, motion, launch-video, mcp
+- Checked on its own site: 2026-12-19
+
+### Paper (by Paper)
+- Profile: https://agentictools.design/agents/paper/
+- Official site: https://paper.design/
+- What it does: A design canvas built on HTML and CSS that your coding agents can read, edit and sync with your code
+- For: Product designers on teams that ship with coding agents
+- Best at: Agents keep tokens, styles and components in sync between your codebase and the canvas
+- Pricing: See site
+- Tags: design-canvas, mcp, design-to-code
+- Checked on its own site: 2026-12-19
 
 ### Cora (by Canva)
 - Profile: https://agentictools.design/agents/canva-cora/
@@ -342,6 +364,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Research
+
+### Research Flow (by Typeform)
+- Profile: https://agentictools.design/agents/typeform-research-flow/
+- Official site: https://www.typeform.com/research-flow
+- What it does: Runs AI-led interviews and usability tests, then sums up themes and clips for you
+- For: Product, UX and research teams
+- Best at: An AI watches usability sessions and catches what people do even when their own feedback misses it
+- Pricing: See site
+- Tags: user-research, usability-testing, ai-interviews
+- Checked on its own site: 2026-12-19
 
 ### Dovetail (by Dovetail)
 - Profile: https://agentictools.design/agents/dovetail/

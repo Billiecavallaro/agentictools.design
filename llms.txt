@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 37 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 40 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -25,6 +25,8 @@ Index: https://agentictools.design/use-cases/
 
 ## Design
 
+- [Raylight](https://agentictools.design/agents/raylight/): Design real HTML and CSS screens, prototype them, then make a launch video from the same file (by Frames of Motion)
+- [Paper](https://agentictools.design/agents/paper/): A design canvas built on HTML and CSS that your coding agents can read, edit and sync with your code (by Paper)
 - [Cora](https://agentictools.design/agents/canva-cora/): Canva's AI agent that plans and builds whole design projects from one chat, all editable (by Canva)
 - [Juice](https://agentictools.design/agents/juice/): An AI model trained to think like a designer that turns a short brief into a finished web page (by MagicPath)
 - [Hexby](https://agentictools.design/agents/hexby/): Turns your real frontend code into a visual canvas you edit through your coding agent. (by Locofy)
@@ -45,6 +47,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Research
 
+- [Research Flow](https://agentictools.design/agents/typeform-research-flow/): Runs AI-led interviews and usability tests, then sums up themes and clips for you (by Typeform)
 - [Dovetail](https://agentictools.design/agents/dovetail/): Pulls customer feedback from many sources into cited insights, chat and agents. (by Dovetail)
 - [Maze](https://agentictools.design/agents/maze/): Recruit participants, run tests and interviews, and get AI-assisted analysis. (by Maze)
 - [Listen Labs](https://agentictools.design/agents/listen-labs/): AI-moderated customer interviews at scale, from study design to slides. (by Listen Labs)

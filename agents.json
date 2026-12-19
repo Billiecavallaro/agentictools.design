@@ -4,6 +4,18 @@
  "updates": [
   {
    "date": "2026-12-19",
+   "text": "Added Raylight, an HTML design canvas that turns your screens into launch videos"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Added Research Flow by Typeform, AI interviews and usability tests"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Added Paper, a code-based design canvas that coding agents can edit"
+  },
+  {
+   "date": "2026-12-19",
    "text": "Added Cora, Canva's AI agent for whole design projects"
   },
   {
@@ -76,6 +88,61 @@
   }
  ],
  "agents": [
+  {
+   "id": "raylight",
+   "name": "Raylight",
+   "maker": "Frames of Motion",
+   "category": "design",
+   "url": "https://www.raylight.app/",
+   "oneLiner": "Design real HTML and CSS screens, prototype them, then make a launch video from the same file",
+   "forWho": "Product designers and startup teams shipping launches",
+   "standout": "Animates your actual screens in 3D for demo videos, and AI coding agents can edit the canvas",
+   "pricing": "Free for design; paid plans for video",
+   "tags": [
+    "html-canvas",
+    "motion",
+    "launch-video",
+    "mcp"
+   ],
+   "verified": "2026-12-19",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "typeform-research-flow",
+   "name": "Research Flow",
+   "maker": "Typeform",
+   "category": "research",
+   "url": "https://www.typeform.com/research-flow",
+   "oneLiner": "Runs AI-led interviews and usability tests, then sums up themes and clips for you",
+   "forWho": "Product, UX and research teams",
+   "standout": "An AI watches usability sessions and catches what people do even when their own feedback misses it",
+   "pricing": "See site",
+   "tags": [
+    "user-research",
+    "usability-testing",
+    "ai-interviews"
+   ],
+   "verified": "2026-12-19",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "paper",
+   "name": "Paper",
+   "maker": "Paper",
+   "category": "design",
+   "url": "https://paper.design/",
+   "oneLiner": "A design canvas built on HTML and CSS that your coding agents can read, edit and sync with your code",
+   "forWho": "Product designers on teams that ship with coding agents",
+   "standout": "Agents keep tokens, styles and components in sync between your codebase and the canvas",
+   "pricing": "See site",
+   "tags": [
+    "design-canvas",
+    "mcp",
+    "design-to-code"
+   ],
+   "verified": "2026-12-19",
+   "added": "2026-12-19"
+  },
   {
    "id": "canva-cora",
    "name": "Cora",
@@ -890,6 +957,10 @@
     {
      "tool": "claude-design",
      "when": "Pick it when you already use Claude and want drafts built from your own components."
+    },
+    {
+     "tool": "paper",
+     "when": "Pick it when you want agents to pull your real components onto a canvas and push changes back."
     }
    ],
    "workflows": [
@@ -1099,6 +1170,10 @@
     {
      "tool": "outset",
      "when": "You want conversations, not task completion. It runs AI-moderated interviews at scale."
+    },
+    {
+     "tool": "typeform-research-flow",
+     "when": "Pick it when you want an AI to run the session and catch what people's own feedback misses."
     }
    ],
    "workflows": [
