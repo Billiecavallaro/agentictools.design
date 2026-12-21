@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 41 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 42 agents, 6 categories, 6 workflows. Last updated 2026-12-21.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -138,6 +138,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Bolt (https://agentictools.design/agents/bolt/), when: You want a quick build that starts from your GitHub repo or Figma file and keeps your design system.
 - Alternative: Cursor (https://agentictools.design/agents/cursor/), when: An engineer is pairing with you. Cursor's cloud agents build, test and demo features in parallel.
 - Alternative: Hexby (https://agentictools.design/agents/hexby/), when: Pick it when you want to tweak the shipped UI visually and let your coding agent write the code.
+- Alternative: Tempo (https://agentictools.design/agents/tempo/), when: Pick it when your app is React, Vue, Svelte or Astro and you want design edits to land in the repo.
 - Watch out: Prototyping on real code means real constraints show up early. That's the point, so don't fight it.
 
 ### What's the best AI setup to turn a Figma design into production code?
@@ -322,6 +323,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Prototyping
+
+### Tempo (by Tempo Labs)
+- Profile: https://agentictools.design/agents/tempo/
+- Official site: https://tempo.new/
+- What it does: A design canvas that works directly with your production React, Vue, Svelte or Astro code
+- For: Designers and front-end teams who ship in code
+- Best at: You design against your real code, so there's no translation or handoff step
+- Pricing: See site
+- Tags: design-to-code, canvas, react
+- Checked on its own site: 2026-12-21
 
 ### Lovable (by Lovable)
 - Profile: https://agentictools.design/agents/lovable/

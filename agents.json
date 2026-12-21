@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "updates": [
+  {
+   "date": "2026-12-21",
+   "text": "Added Tempo, a design canvas that edits production code"
+  },
   {
    "date": "2026-12-19",
    "text": "Added AIDesigner Desktop, a design canvas for your coding agent"
@@ -92,6 +96,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "tempo",
+   "name": "Tempo",
+   "maker": "Tempo Labs",
+   "category": "prototype",
+   "url": "https://tempo.new/",
+   "oneLiner": "A design canvas that works directly with your production React, Vue, Svelte or Astro code",
+   "forWho": "Designers and front-end teams who ship in code",
+   "standout": "You design against your real code, so there's no translation or handoff step",
+   "pricing": "See site",
+   "tags": [
+    "design-to-code",
+    "canvas",
+    "react"
+   ],
+   "verified": "2026-12-21",
+   "added": "2026-12-21"
+  },
   {
    "id": "aidesigner-desktop",
    "name": "AIDesigner Desktop",
@@ -1096,6 +1118,10 @@
     {
      "tool": "hexby",
      "when": "Pick it when you want to tweak the shipped UI visually and let your coding agent write the code."
+    },
+    {
+     "tool": "tempo",
+     "when": "Pick it when your app is React, Vue, Svelte or Astro and you want design edits to land in the repo."
     }
    ],
    "workflows": [

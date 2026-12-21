@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 41 agents, 6 categories, 6 workflows. Last updated 2026-12-19.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 42 agents, 6 categories, 6 workflows. Last updated 2026-12-21.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -40,6 +40,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Prototyping
 
+- [Tempo](https://agentictools.design/agents/tempo/): A design canvas that works directly with your production React, Vue, Svelte or Astro code (by Tempo Labs)
 - [Lovable](https://agentictools.design/agents/lovable/): Builds and hosts full apps from plain-language chat, backend included. (by Lovable)
 - [Bolt](https://agentictools.design/agents/bolt/): Chat-based builder for websites, apps, slides and prototypes with built-in hosting. (by Bolt)
 - [v0](https://agentictools.design/agents/v0/): Prompt-to-web-app builder that plans, codes and deploys full-stack sites. (by Vercel)
