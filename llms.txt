@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 42 agents, 6 categories, 6 workflows. Last updated 2026-12-21.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 43 agents, 6 categories, 6 workflows. Last updated 2026-12-22.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -25,6 +25,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Design
 
+- [Elyx](https://agentictools.design/agents/elyx/): A desktop design canvas that saves designs as plain-text files in your code repo, so AI agents can edit them (by Elyx)
 - [AIDesigner Desktop](https://agentictools.design/agents/aidesigner-desktop/): A design canvas where your coding agent makes and edits UI, drawing on a library of real screens (by AIDesigner)
 - [Raylight](https://agentictools.design/agents/raylight/): Design real HTML and CSS screens, prototype them, then make a launch video from the same file (by Frames of Motion)
 - [Paper](https://agentictools.design/agents/paper/): A design canvas built on HTML and CSS that your coding agents can read, edit and sync with your code (by Paper)

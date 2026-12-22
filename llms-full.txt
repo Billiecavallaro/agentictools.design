@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 42 agents, 6 categories, 6 workflows. Last updated 2026-12-21.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 43 agents, 6 categories, 6 workflows. Last updated 2026-12-22.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -113,6 +113,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Claude Design (https://agentictools.design/agents/claude-design/), when: Pick it when you already use Claude and want drafts built from your own components.
 - Alternative: Paper (https://agentictools.design/agents/paper/), when: Pick it when you want agents to pull your real components onto a canvas and push changes back.
 - Alternative: AIDesigner Desktop (https://agentictools.design/agents/aidesigner-desktop/), when: Pick it when you already use Claude Code or Codex and want designs that match your codebase.
+- Alternative: Elyx (https://agentictools.design/agents/elyx/), when: Pick it when you want agents designing with your real React components, saved right in your repo.
 - Watch out: AI is only as on-brand as your library. If your components and tokens are messy in Figma, the agent will copy the mess faithfully.
 
 ### What's the best AI setup to turn a whiteboard sketch into a prototype?
@@ -200,6 +201,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Elyx (by Elyx)
+- Profile: https://agentictools.design/agents/elyx/
+- Official site: https://elyx.design/
+- What it does: A desktop design canvas that saves designs as plain-text files in your code repo, so AI agents can edit them
+- For: Product teams designing alongside coding agents
+- Best at: Drop real React components onto the canvas and steer agents working on the design next to your code
+- Pricing: Free plan; Pro €20/seat/mo
+- Tags: design-canvas, design-to-code, react
+- Checked on its own site: 2026-12-22
 
 ### AIDesigner Desktop (by AIDesigner)
 - Profile: https://agentictools.design/agents/aidesigner-desktop/

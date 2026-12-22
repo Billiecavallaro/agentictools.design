@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "updates": [
+  {
+   "date": "2026-12-22",
+   "text": "Added Elyx, a design canvas that keeps designs as files in your code repo"
+  },
   {
    "date": "2026-12-21",
    "text": "Added Tempo, a design canvas that edits production code"
@@ -96,6 +100,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "elyx",
+   "name": "Elyx",
+   "maker": "Elyx",
+   "category": "design",
+   "url": "https://elyx.design/",
+   "oneLiner": "A desktop design canvas that saves designs as plain-text files in your code repo, so AI agents can edit them",
+   "forWho": "Product teams designing alongside coding agents",
+   "standout": "Drop real React components onto the canvas and steer agents working on the design next to your code",
+   "pricing": "Free plan; Pro €20/seat/mo",
+   "tags": [
+    "design-canvas",
+    "design-to-code",
+    "react"
+   ],
+   "verified": "2026-12-22",
+   "added": "2026-12-22"
+  },
   {
    "id": "tempo",
    "name": "Tempo",
@@ -1009,6 +1031,10 @@
     {
      "tool": "aidesigner-desktop",
      "when": "Pick it when you already use Claude Code or Codex and want designs that match your codebase."
+    },
+    {
+     "tool": "elyx",
+     "when": "Pick it when you want agents designing with your real React components, saved right in your repo."
     }
    ],
    "workflows": [
