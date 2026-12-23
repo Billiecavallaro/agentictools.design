@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "updates": [
+  {
+   "date": "2026-12-23",
+   "text": "Added OpenPencil, an open-source design editor with a built-in AI agent"
+  },
   {
    "date": "2026-12-22",
    "text": "Added Elyx, a design canvas that keeps designs as files in your code repo"
@@ -100,6 +104,25 @@
   }
  ],
  "agents": [
+  {
+   "id": "openpencil",
+   "name": "OpenPencil",
+   "maker": "OpenPencil",
+   "category": "design",
+   "url": "https://openpencil.dev/",
+   "oneLiner": "A free, open-source design editor that opens Figma and Sketch files and has a built-in AI agent",
+   "forWho": "Designers who want their files without lock-in",
+   "standout": "Lets any coding agent design right in the editor, then exports the work as React, Vue or Tailwind code",
+   "pricing": "Free and open source; paid cloud plans",
+   "tags": [
+    "open-source",
+    "figma-files",
+    "mcp",
+    "design-to-code"
+   ],
+   "verified": "2026-12-23",
+   "added": "2026-12-23"
+  },
   {
    "id": "elyx",
    "name": "Elyx",
@@ -1075,6 +1098,10 @@
     {
      "tool": "v0",
      "when": "It's a web app and you want it deployed to Vercel in one click."
+    },
+    {
+     "tool": "openpencil",
+     "when": "Pick it when you want a free, open-source editor that exports your Figma file as code."
     }
    ],
    "workflows": [

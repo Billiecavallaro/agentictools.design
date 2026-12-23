@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 43 agents, 6 categories, 6 workflows. Last updated 2026-12-22.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 44 agents, 6 categories, 6 workflows. Last updated 2026-12-23.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -154,6 +154,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Bolt (https://agentictools.design/agents/bolt/), when: It's a new app, not a change to an existing one. Start the build from the Figma design and keep your design system.
 - Alternative: Cursor (https://agentictools.design/agents/cursor/), when: Your engineers already work in Cursor. Its agents build, test and demo the feature.
 - Alternative: v0 (https://agentictools.design/agents/v0/), when: It's a web app and you want it deployed to Vercel in one click.
+- Alternative: OpenPencil (https://agentictools.design/agents/openpencil/), when: Pick it when you want a free, open-source editor that exports your Figma file as code.
 - Watch out: Review the pull request the way you'd review a junior designer's mockup. Check spacing, states and edge cases, not just the happy path.
 
 ### What's the best AI setup to get design QA fixes shipped?
@@ -201,6 +202,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### OpenPencil (by OpenPencil)
+- Profile: https://agentictools.design/agents/openpencil/
+- Official site: https://openpencil.dev/
+- What it does: A free, open-source design editor that opens Figma and Sketch files and has a built-in AI agent
+- For: Designers who want their files without lock-in
+- Best at: Lets any coding agent design right in the editor, then exports the work as React, Vue or Tailwind code
+- Pricing: Free and open source; paid cloud plans
+- Tags: open-source, figma-files, mcp, design-to-code
+- Checked on its own site: 2026-12-23
 
 ### Elyx (by Elyx)
 - Profile: https://agentictools.design/agents/elyx/
