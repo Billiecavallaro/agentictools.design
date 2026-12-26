@@ -1,4 +1,5 @@
 {
+ "21st": "https://21st.dev/apple-touch-icon.png",
  "aidesigner-desktop": "https://www.aidesigner.ai/apple-touch-icon.png",
  "amplitude-wave": "https://amplitude.com/nextjs-public/favicon/apple-touch-icon.png",
  "atlassian-rovo": "https://www.atlassian.com/apple-touch-icon.png",
@@ -6,6 +7,7 @@
  "canva-cora": "https://www.canva.com/favicon.ico",
  "chatgpt-agent": "https://chatgpt.com/cdn/assets/favicon-180x180-ee49640db59e.webp",
  "chatprd": "https://www.chatprd.ai/favicon.ico",
+ "cherrypick": "https://cherrypick.tolgahanbora.com/icons/apple-touch-icon.png",
  "claude": "https://claude.com/apple-touch-icon.png",
  "claude-code": "https://claude.com/apple-touch-icon.png",
  "claude-design": "https://claude.com/apple-touch-icon.png",
@@ -15,6 +17,7 @@
  "elyx": "https://elyx.design/apple-icon.png?apple-icon.1ee_wngo7_ewi.png",
  "figma-agent": "https://static.figma.com/app/icon/2/touch-180.png",
  "figma-make": "https://static.figma.com/app/icon/2/touch-180.png",
+ "flora-ivy": "https://try.flora.ai/apple-icon.png",
  "flutterflow": "https://flutterflow.io/apple-touch-icon.png",
  "github-copilot": "https://github.com/apple-touch-icon.png",
  "google-stitch": "https://www.gstatic.com/labs-code/stitch/favicon-512x512.png",
