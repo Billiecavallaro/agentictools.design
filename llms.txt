@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 44 agents, 6 categories, 6 workflows. Last updated 2026-12-23.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 47 agents, 6 categories, 6 workflows. Last updated 2026-12-26.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -25,6 +25,9 @@ Index: https://agentictools.design/use-cases/
 
 ## Design
 
+- [Ivy](https://agentictools.design/agents/flora-ivy/): A Mac assistant that does creative work inside apps like Figma and Photoshop from a plain request (by FLORA)
+- [Cherrypick](https://agentictools.design/agents/cherrypick/): A reference board where you mark up screenshots and turn them into a design brief for coding agents (by Tolgahan Bora)
+- [21st](https://agentictools.design/agents/21st/): Save UI you like and why, so your coding agent reads your taste before it designs (by 21st)
 - [OpenPencil](https://agentictools.design/agents/openpencil/): A free, open-source design editor that opens Figma and Sketch files and has a built-in AI agent (by OpenPencil)
 - [Elyx](https://agentictools.design/agents/elyx/): A desktop design canvas that saves designs as plain-text files in your code repo, so AI agents can edit them (by Elyx)
 - [AIDesigner Desktop](https://agentictools.design/agents/aidesigner-desktop/): A design canvas where your coding agent makes and edits UI, drawing on a library of real screens (by AIDesigner)

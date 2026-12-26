@@ -1,7 +1,19 @@
 {
  "schema": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-26",
  "updates": [
+  {
+   "date": "2026-12-26",
+   "text": "Added Ivy by FLORA, a Mac assistant that works inside your creative apps"
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Added Cherrypick, a reference board that turns screenshots into AI design briefs"
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Added 21st, which gives your coding agent your design taste"
+  },
   {
    "date": "2026-12-23",
    "text": "Added OpenPencil, an open-source design editor with a built-in AI agent"
@@ -104,6 +116,60 @@
   }
  ],
  "agents": [
+  {
+   "id": "flora-ivy",
+   "name": "Ivy",
+   "maker": "FLORA",
+   "category": "design",
+   "url": "https://flora.ai/ivy",
+   "oneLiner": "A Mac assistant that does creative work inside apps like Figma and Photoshop from a plain request",
+   "forWho": "Designers, art directors and creative teams",
+   "standout": "Runs one brief across your creative apps, keeps each change on its own layer and posts results to a shared board",
+   "pricing": "See site",
+   "tags": [
+    "creative-agent",
+    "figma",
+    "mac-app"
+   ],
+   "verified": "2026-12-26",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cherrypick",
+   "name": "Cherrypick",
+   "maker": "Tolgahan Bora",
+   "category": "design",
+   "url": "https://cherrypick.tolgahanbora.com/",
+   "oneLiner": "A reference board where you mark up screenshots and turn them into a design brief for coding agents",
+   "forWho": "Designers handing visual direction to AI coding tools",
+   "standout": "Pick the exact part of a reference, add a note, and copy a ready prompt for your AI coding tool",
+   "pricing": "Free and open source",
+   "tags": [
+    "references",
+    "design-brief",
+    "coding-agents"
+   ],
+   "verified": "2026-12-26",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "21st",
+   "name": "21st",
+   "maker": "21st",
+   "category": "design",
+   "url": "https://21st.dev/",
+   "oneLiner": "Save UI you like and why, so your coding agent reads your taste before it designs",
+   "forWho": "Design engineers and builders using coding agents",
+   "standout": "A saved taste profile your agent follows, plus a canvas to compare design directions side by side",
+   "pricing": "Free plan; Pro $10/editor/mo (yearly)",
+   "tags": [
+    "design-taste",
+    "coding-agents",
+    "ui-components"
+   ],
+   "verified": "2026-12-26",
+   "added": "2026-12-26"
+  },
   {
    "id": "openpencil",
    "name": "OpenPencil",

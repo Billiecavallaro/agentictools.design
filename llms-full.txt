@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 44 agents, 6 categories, 6 workflows. Last updated 2026-12-23.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 47 agents, 6 categories, 6 workflows. Last updated 2026-12-26.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -202,6 +202,36 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Ivy (by FLORA)
+- Profile: https://agentictools.design/agents/flora-ivy/
+- Official site: https://flora.ai/ivy
+- What it does: A Mac assistant that does creative work inside apps like Figma and Photoshop from a plain request
+- For: Designers, art directors and creative teams
+- Best at: Runs one brief across your creative apps, keeps each change on its own layer and posts results to a shared board
+- Pricing: See site
+- Tags: creative-agent, figma, mac-app
+- Checked on its own site: 2026-12-26
+
+### Cherrypick (by Tolgahan Bora)
+- Profile: https://agentictools.design/agents/cherrypick/
+- Official site: https://cherrypick.tolgahanbora.com/
+- What it does: A reference board where you mark up screenshots and turn them into a design brief for coding agents
+- For: Designers handing visual direction to AI coding tools
+- Best at: Pick the exact part of a reference, add a note, and copy a ready prompt for your AI coding tool
+- Pricing: Free and open source
+- Tags: references, design-brief, coding-agents
+- Checked on its own site: 2026-12-26
+
+### 21st (by 21st)
+- Profile: https://agentictools.design/agents/21st/
+- Official site: https://21st.dev/
+- What it does: Save UI you like and why, so your coding agent reads your taste before it designs
+- For: Design engineers and builders using coding agents
+- Best at: A saved taste profile your agent follows, plus a canvas to compare design directions side by side
+- Pricing: Free plan; Pro $10/editor/mo (yearly)
+- Tags: design-taste, coding-agents, ui-components
+- Checked on its own site: 2026-12-26
 
 ### OpenPencil (by OpenPencil)
 - Profile: https://agentictools.design/agents/openpencil/
