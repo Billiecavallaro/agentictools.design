@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 47 agents, 6 categories, 6 workflows. Last updated 2026-12-26.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 49 agents, 6 categories, 6 workflows. Last updated 2026-12-27.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -202,6 +202,26 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Nano Banana 3 (by Google DeepMind)
+- Profile: https://agentictools.design/agents/nano-banana-3/
+- Official site: https://deepmind.google/models/gemini-image/pro/
+- What it does: Google's image model that splits pictures into editable layers and can export editable SVG
+- For: Designers making visual assets and mockups
+- Best at: Breaks a flat image into background, object and text layers you can edit one at a time
+- Pricing: See site
+- Tags: image-generation, layers, svg
+- Checked on its own site: 2026-12-27
+
+### Midjourney (by Midjourney)
+- Profile: https://agentictools.design/agents/midjourney/
+- Official site: https://www.midjourney.com/
+- What it does: Image generator for concept art and visual exploration, now on its V9 model
+- For: Designers exploring visual directions and moodboards
+- Best at: V9 adds a 4K upscaler that takes images up to 4096 pixels for sharper concept art
+- Pricing: See site
+- Tags: image-generation, concepts, moodboards
+- Checked on its own site: 2026-12-27
 
 ### Ivy (by FLORA)
 - Profile: https://agentictools.design/agents/flora-ivy/

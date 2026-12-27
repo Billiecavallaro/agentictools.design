@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "updates": [
+  {
+   "date": "2026-12-27",
+   "text": "Added Nano Banana 3, Google's image model that splits images into editable layers"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Added Midjourney, now on V9 with a 4K upscaler"
+  },
   {
    "date": "2026-12-26",
    "text": "Added Ivy by FLORA, a Mac assistant that works inside your creative apps"
@@ -116,6 +124,42 @@
   }
  ],
  "agents": [
+  {
+   "id": "nano-banana-3",
+   "name": "Nano Banana 3",
+   "maker": "Google DeepMind",
+   "category": "design",
+   "url": "https://deepmind.google/models/gemini-image/pro/",
+   "oneLiner": "Google's image model that splits pictures into editable layers and can export editable SVG",
+   "forWho": "Designers making visual assets and mockups",
+   "standout": "Breaks a flat image into background, object and text layers you can edit one at a time",
+   "pricing": "See site",
+   "tags": [
+    "image-generation",
+    "layers",
+    "svg"
+   ],
+   "verified": "2026-12-27",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "midjourney",
+   "name": "Midjourney",
+   "maker": "Midjourney",
+   "category": "design",
+   "url": "https://www.midjourney.com/",
+   "oneLiner": "Image generator for concept art and visual exploration, now on its V9 model",
+   "forWho": "Designers exploring visual directions and moodboards",
+   "standout": "V9 adds a 4K upscaler that takes images up to 4096 pixels for sharper concept art",
+   "pricing": "See site",
+   "tags": [
+    "image-generation",
+    "concepts",
+    "moodboards"
+   ],
+   "verified": "2026-12-27",
+   "added": "2026-12-27"
+  },
   {
    "id": "flora-ivy",
    "name": "Ivy",
