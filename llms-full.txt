@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 49 agents, 6 categories, 6 workflows. Last updated 2026-12-27.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 50 agents, 6 categories, 6 workflows. Last updated 2026-12-28.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -155,6 +155,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Cursor (https://agentictools.design/agents/cursor/), when: Your engineers already work in Cursor. Its agents build, test and demo the feature.
 - Alternative: v0 (https://agentictools.design/agents/v0/), when: It's a web app and you want it deployed to Vercel in one click.
 - Alternative: OpenPencil (https://agentictools.design/agents/openpencil/), when: Pick it when you want a free, open-source editor that exports your Figma file as code.
+- Alternative: Figma plugin in ChatGPT (https://agentictools.design/agents/figma-plugin-in-chatgpt/), when: Pick it when your team already works in ChatGPT and wants a spec straight from the frame.
 - Watch out: Review the pull request the way you'd review a junior designer's mockup. Check spacing, states and edge cases, not just the happy path.
 
 ### What's the best AI setup to get design QA fixes shipped?
@@ -202,6 +203,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Figma plugin in ChatGPT (by Figma)
+- Profile: https://agentictools.design/agents/figma-plugin-in-chatgpt/
+- Official site: https://www.figma.com/blog/figma-plugin-in-chatgpt/
+- What it does: Puts a live Figma canvas inside ChatGPT to make design variations, FigJam diagrams and slides
+- For: Product designers and teams who already plan in ChatGPT
+- Best at: Writes an implementation spec on the canvas from your selected design and the team's comments
+- Pricing: See site
+- Tags: figma, chatgpt, specs, handoff
+- Checked on its own site: 2026-12-28
 
 ### Nano Banana 3 (by Google DeepMind)
 - Profile: https://agentictools.design/agents/nano-banana-3/

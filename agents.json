@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "updates": [
+  {
+   "date": "2026-12-28",
+   "text": "Added the Figma plugin in ChatGPT, a live Figma canvas inside ChatGPT"
+  },
   {
    "date": "2026-12-27",
    "text": "Added Nano Banana 3, Google's image model that splits images into editable layers"
@@ -124,6 +128,25 @@
   }
  ],
  "agents": [
+  {
+   "id": "figma-plugin-in-chatgpt",
+   "name": "Figma plugin in ChatGPT",
+   "maker": "Figma",
+   "category": "design",
+   "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+   "oneLiner": "Puts a live Figma canvas inside ChatGPT to make design variations, FigJam diagrams and slides",
+   "forWho": "Product designers and teams who already plan in ChatGPT",
+   "standout": "Writes an implementation spec on the canvas from your selected design and the team's comments",
+   "pricing": "See site",
+   "tags": [
+    "figma",
+    "chatgpt",
+    "specs",
+    "handoff"
+   ],
+   "verified": "2026-12-28",
+   "added": "2026-12-28"
+  },
   {
    "id": "nano-banana-3",
    "name": "Nano Banana 3",
@@ -1212,6 +1235,10 @@
     {
      "tool": "openpencil",
      "when": "Pick it when you want a free, open-source editor that exports your Figma file as code."
+    },
+    {
+     "tool": "figma-plugin-in-chatgpt",
+     "when": "Pick it when your team already works in ChatGPT and wants a spec straight from the frame."
     }
    ],
    "workflows": [

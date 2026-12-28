@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 49 agents, 6 categories, 6 workflows. Last updated 2026-12-27.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 50 agents, 6 categories, 6 workflows. Last updated 2026-12-28.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -25,6 +25,7 @@ Index: https://agentictools.design/use-cases/
 
 ## Design
 
+- [Figma plugin in ChatGPT](https://agentictools.design/agents/figma-plugin-in-chatgpt/): Puts a live Figma canvas inside ChatGPT to make design variations, FigJam diagrams and slides (by Figma)
 - [Nano Banana 3](https://agentictools.design/agents/nano-banana-3/): Google's image model that splits pictures into editable layers and can export editable SVG (by Google DeepMind)
 - [Midjourney](https://agentictools.design/agents/midjourney/): Image generator for concept art and visual exploration, now on its V9 model (by Midjourney)
 - [Ivy](https://agentictools.design/agents/flora-ivy/): A Mac assistant that does creative work inside apps like Figma and Photoshop from a plain request (by FLORA)
