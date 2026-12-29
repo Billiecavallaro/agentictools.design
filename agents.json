@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "updates": [
+  {
+   "date": "2026-12-29",
+   "text": "Added Varelyo, a Mac app that designs React UI inside your codebase"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Added Rebuild, which breaks any app link into its screens, parts and flows"
+  },
   {
    "date": "2026-12-28",
    "text": "Added the Figma plugin in ChatGPT, a live Figma canvas inside ChatGPT"
@@ -128,6 +136,42 @@
   }
  ],
  "agents": [
+  {
+   "id": "varelyo",
+   "name": "Varelyo",
+   "maker": "Varelyo",
+   "category": "design",
+   "url": "https://varelyo.com/",
+   "oneLiner": "A Mac app that turns a prompt or Figma frame into React UI right inside your codebase",
+   "forWho": "Designers and teams building React products",
+   "standout": "New screens reuse your own components and tokens, and visual edits save straight back to code",
+   "pricing": "Free plan with 5 AI days a month",
+   "tags": [
+    "design-to-code",
+    "react",
+    "design-system"
+   ],
+   "verified": "2026-12-29",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "rebuild",
+   "name": "Rebuild",
+   "maker": "SF34 Inc",
+   "category": "design",
+   "url": "https://rebuild.so/",
+   "oneLiner": "Paste an app or website link and see its screens broken into named parts and user flows",
+   "forWho": "Designers, PMs and founders studying other products",
+   "standout": "Breaks a live app into named components and flows you can use as the starting point for your own",
+   "pricing": "Free to start; see site",
+   "tags": [
+    "wireframes",
+    "competitive-analysis",
+    "user-flows"
+   ],
+   "verified": "2026-12-29",
+   "added": "2026-12-29"
+  },
   {
    "id": "figma-plugin-in-chatgpt",
    "name": "Figma plugin in ChatGPT",
@@ -1239,6 +1283,10 @@
     {
      "tool": "figma-plugin-in-chatgpt",
      "when": "Pick it when your team already works in ChatGPT and wants a spec straight from the frame."
+    },
+    {
+     "tool": "varelyo",
+     "when": "Pick it when the code must reuse your React components and tokens."
     }
    ],
    "workflows": [
@@ -1520,6 +1568,10 @@
     {
      "tool": "perplexity-comet",
      "when": "You'd rather browse yourself. Its assistant compares how different sources cover a topic without leaving the page."
+    },
+    {
+     "tool": "rebuild",
+     "when": "Pick it to see a rival app's screens and flows broken into parts."
     }
    ],
    "workflows": [

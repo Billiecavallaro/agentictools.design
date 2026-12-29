@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 50 agents, 6 categories, 6 workflows. Last updated 2026-12-28.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 52 agents, 6 categories, 6 workflows. Last updated 2026-12-29.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -82,6 +82,7 @@ Index: https://agentictools.design/use-cases/
   2. Claude (https://agentictools.design/agents/claude/): Reads the comparison and writes up the gaps and opportunities. Pricing: Free plan; Pro $20/mo ($17 billed annually)
   3. Notion Agent (https://agentictools.design/agents/notion-agent/): Saves the brief and next steps where the team will find them. Pricing: Trial on Free; full agent on Business, $20/seat/mo
 - Alternative: Comet (https://agentictools.design/agents/perplexity-comet/), when: You'd rather browse yourself. Its assistant compares how different sources cover a topic without leaving the page.
+- Alternative: Rebuild (https://agentictools.design/agents/rebuild/), when: Pick it to see a rival app's screens and flows broken into parts.
 - Watch out: Agents read marketing pages, and marketing pages flatter. Pair the scan with real reviews or customer calls before you draw conclusions.
 
 ### What's the best AI setup to turn a PRD into a clickable prototype?
@@ -156,6 +157,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: v0 (https://agentictools.design/agents/v0/), when: It's a web app and you want it deployed to Vercel in one click.
 - Alternative: OpenPencil (https://agentictools.design/agents/openpencil/), when: Pick it when you want a free, open-source editor that exports your Figma file as code.
 - Alternative: Figma plugin in ChatGPT (https://agentictools.design/agents/figma-plugin-in-chatgpt/), when: Pick it when your team already works in ChatGPT and wants a spec straight from the frame.
+- Alternative: Varelyo (https://agentictools.design/agents/varelyo/), when: Pick it when the code must reuse your React components and tokens.
 - Watch out: Review the pull request the way you'd review a junior designer's mockup. Check spacing, states and edge cases, not just the happy path.
 
 ### What's the best AI setup to get design QA fixes shipped?
@@ -203,6 +205,26 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Varelyo (by Varelyo)
+- Profile: https://agentictools.design/agents/varelyo/
+- Official site: https://varelyo.com/
+- What it does: A Mac app that turns a prompt or Figma frame into React UI right inside your codebase
+- For: Designers and teams building React products
+- Best at: New screens reuse your own components and tokens, and visual edits save straight back to code
+- Pricing: Free plan with 5 AI days a month
+- Tags: design-to-code, react, design-system
+- Checked on its own site: 2026-12-29
+
+### Rebuild (by SF34 Inc)
+- Profile: https://agentictools.design/agents/rebuild/
+- Official site: https://rebuild.so/
+- What it does: Paste an app or website link and see its screens broken into named parts and user flows
+- For: Designers, PMs and founders studying other products
+- Best at: Breaks a live app into named components and flows you can use as the starting point for your own
+- Pricing: Free to start; see site
+- Tags: wireframes, competitive-analysis, user-flows
+- Checked on its own site: 2026-12-29
 
 ### Figma plugin in ChatGPT (by Figma)
 - Profile: https://agentictools.design/agents/figma-plugin-in-chatgpt/
