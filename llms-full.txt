@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 52 agents, 6 categories, 6 workflows. Last updated 2026-12-29.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 54 agents, 6 categories, 6 workflows. Last updated 2026-12-30.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -205,6 +205,26 @@ Index: https://agentictools.design/use-cases/
 
 
 ## Design
+
+### Sheet (by Sheet)
+- Profile: https://agentictools.design/agents/sheet/
+- Official site: https://usesheet.xyz/
+- What it does: A free, open-source design editor for Mac, Windows and Linux, with AI agents that can edit your designs
+- For: Designers and design engineers who want files in Git
+- Best at: Works offline, imports Figma and Paper files, and tracks design changes in Git
+- Pricing: Free, no account needed
+- Tags: open-source, ui-design, desktop, git
+- Checked on its own site: 2026-12-30
+
+### Ideogram Layerize Text (by Ideogram)
+- Profile: https://agentictools.design/agents/ideogram-layerize/
+- Official site: https://ideogram.ai/features/text-layers/
+- What it does: Turns the words in a flat image into editable text layers while keeping the artwork in place
+- For: Designers and brand teams reworking finished visuals
+- Best at: Swap the copy, colors and styling on a finished graphic without rebuilding it
+- Pricing: Uses credits; pay as you go from $10
+- Tags: image-editing, text-layers, marketing-design
+- Checked on its own site: 2026-12-30
 
 ### Varelyo (by Varelyo)
 - Profile: https://agentictools.design/agents/varelyo/

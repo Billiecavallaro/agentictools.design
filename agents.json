@@ -1,7 +1,15 @@
 {
  "schema": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "updates": [
+  {
+   "date": "2026-12-30",
+   "text": "Added Sheet, an open-source interface design editor"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Added Ideogram Layerize Text, which turns text in images into editable layers"
+  },
   {
    "date": "2026-12-29",
    "text": "Added Varelyo, a Mac app that designs React UI inside your codebase"
@@ -136,6 +144,43 @@
   }
  ],
  "agents": [
+  {
+   "id": "sheet",
+   "name": "Sheet",
+   "maker": "Sheet",
+   "category": "design",
+   "url": "https://usesheet.xyz/",
+   "oneLiner": "A free, open-source design editor for Mac, Windows and Linux, with AI agents that can edit your designs",
+   "forWho": "Designers and design engineers who want files in Git",
+   "standout": "Works offline, imports Figma and Paper files, and tracks design changes in Git",
+   "pricing": "Free, no account needed",
+   "tags": [
+    "open-source",
+    "ui-design",
+    "desktop",
+    "git"
+   ],
+   "verified": "2026-12-30",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "ideogram-layerize",
+   "name": "Ideogram Layerize Text",
+   "maker": "Ideogram",
+   "category": "design",
+   "url": "https://ideogram.ai/features/text-layers/",
+   "oneLiner": "Turns the words in a flat image into editable text layers while keeping the artwork in place",
+   "forWho": "Designers and brand teams reworking finished visuals",
+   "standout": "Swap the copy, colors and styling on a finished graphic without rebuilding it",
+   "pricing": "Uses credits; pay as you go from $10",
+   "tags": [
+    "image-editing",
+    "text-layers",
+    "marketing-design"
+   ],
+   "verified": "2026-12-30",
+   "added": "2026-12-30"
+  },
   {
    "id": "varelyo",
    "name": "Varelyo",
