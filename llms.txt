@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 54 agents, 6 categories, 6 workflows. Last updated 2026-12-30.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 55 agents, 6 categories, 6 workflows. Last updated 2026-12-31.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -90,6 +90,7 @@ Index: https://agentictools.design/use-cases/
 
 ## General
 
+- [Gemini agent](https://agentictools.design/agents/gemini-agent-workspace/): An agent in Google Workspace that takes a goal and does multi-step work across Gmail, Drive, Sheets and Slides (by Google)
 - [Zapier Zaps](https://agentictools.design/agents/zapier-zaps/): Describe an automation to an AI agent and it builds a Zap that Zapier hosts and keeps running (by Zapier)
 - [Claude](https://agentictools.design/agents/claude/): General AI assistant on web, desktop and mobile for writing, analysis and research. (by Anthropic)
 - [ChatGPT agent](https://agentictools.design/agents/chatgpt-agent/): ChatGPT mode that uses its own browser to complete multi-step tasks. (by OpenAI)

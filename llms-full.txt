@@ -1,6 +1,6 @@
 # agentictools.design
 
-> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 54 agents, 6 categories, 6 workflows. Last updated 2026-12-30.
+> A free guide to which AI agents product designers and product managers should use for which job. 14 use cases, each with the recommended setup: which agents to use, in what order, and why. It also keeps a daily-updated directory where each listing says what the tool does in 30 seconds, who it is for, what it is best at and what it costs, checked against the product's own website. 55 agents, 6 categories, 6 workflows. Last updated 2026-12-31.
 
 Machine-readable data: https://agentictools.design/agents.json (agents: name, maker, category, url, oneLiner, forWho, standout, pricing, tags, verified, added; usecases: job, stage, for, answer, setup, alternatives, workflows, watchOut).
 
@@ -201,6 +201,7 @@ Index: https://agentictools.design/use-cases/
 - Alternative: Rovo (https://agentictools.design/agents/atlassian-rovo/), when: Your team runs on Jira and Confluence. Its agents work across both.
 - Alternative: Dovetail (https://agentictools.design/agents/dovetail/), when: The updates are about research and customer insight.
 - Alternative: Zapier Zaps (https://agentictools.design/agents/zapier-zaps/), when: Pick it when updates need to pull from many apps your team already uses.
+- Alternative: Gemini agent (https://agentictools.design/agents/gemini-agent-workspace/), when: Pick it when your team's docs, mail and trackers already live in Google Workspace.
 - Watch out: Automate the gathering, not the judgment. Read each update before it goes out, at least for the first month.
 
 
@@ -720,6 +721,16 @@ Index: https://agentictools.design/use-cases/
 
 
 ## General
+
+### Gemini agent (by Google)
+- Profile: https://agentictools.design/agents/gemini-agent-workspace/
+- Official site: https://workspace.google.com/solutions/ai/
+- What it does: An agent in Google Workspace that takes a goal and does multi-step work across Gmail, Drive, Sheets and Slides
+- For: Teams that run their work in Google Workspace
+- Best at: Team minis: shared helper agents with their own account that you give access to only the folders and threads they need
+- Pricing: Part of Workspace Business plans
+- Tags: workspace, automation, agents
+- Checked on its own site: 2026-12-31
 
 ### Zapier Zaps (by Zapier)
 - Profile: https://agentictools.design/agents/zapier-zaps/

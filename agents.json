@@ -1,7 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "updates": [
+  {
+   "date": "2026-12-31",
+   "text": "Added Gemini agent, Google's agent for work across Workspace apps"
+  },
   {
    "date": "2026-12-30",
    "text": "Added Sheet, an open-source interface design editor"
@@ -144,6 +148,24 @@
   }
  ],
  "agents": [
+  {
+   "id": "gemini-agent-workspace",
+   "name": "Gemini agent",
+   "maker": "Google",
+   "category": "general",
+   "url": "https://workspace.google.com/solutions/ai/",
+   "oneLiner": "An agent in Google Workspace that takes a goal and does multi-step work across Gmail, Drive, Sheets and Slides",
+   "forWho": "Teams that run their work in Google Workspace",
+   "standout": "Team minis: shared helper agents with their own account that you give access to only the folders and threads they need",
+   "pricing": "Part of Workspace Business plans",
+   "tags": [
+    "workspace",
+    "automation",
+    "agents"
+   ],
+   "verified": "2026-12-31",
+   "added": "2026-12-31"
+  },
   {
    "id": "sheet",
    "name": "Sheet",
@@ -1739,6 +1761,10 @@
     {
      "tool": "zapier-zaps",
      "when": "Pick it when updates need to pull from many apps your team already uses."
+    },
+    {
+     "tool": "gemini-agent-workspace",
+     "when": "Pick it when your team's docs, mail and trackers already live in Google Workspace."
     }
    ],
    "workflows": [],
